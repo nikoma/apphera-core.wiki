@@ -1,4 +1,4 @@
-[HOME](../home)
+[HOME](../)
 
 ## JQuery Examples
 
